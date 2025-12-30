@@ -18,7 +18,7 @@ For design rationale and intent, see the Tour.
 | Shift | A | S | D | F | G |
 | Lpad (LT) | Z | X | C | V | B |
 |  | Ctrl | Win | Alt | VS (LT) | Mouse (LT) |
-| | | | | | Enter | MacroNav (LT) |
+| | | | | | Enter | MacroNum (LT) |
 
 ---
 
@@ -27,8 +27,8 @@ For design rationale and intent, see the Tour.
 |---|---|---|---|---|---|---|
 | | Y | U | I | O | P | \ |
 | | H | J | K | L | ; | Shift |
-| | N | M | , | . | / | 1Password |
-| | Numbers (LT) |  | AltGr | Win | Ctrl | Mute Mic |
+| | N | M | , | . | / | Caps Word |
+| | 1Password | Caps | AltGr | Win | Ctrl | Mute Mic |
 | Symbols (LT) | Space |
 
 * 1Password: macro for bringing up 1Password's Quick Access
@@ -46,7 +46,7 @@ For design rationale and intent, see the Tour.
 | Shift | F9 | F10 | F11 | F12 | F7 |
 | LPad (LT) | Ctrl+Shift+Tab | Ctrl+Tab | WWW Back | WWW Fwd | F8 |
 | Base (LT) | Ctrl | Win | Alt | VS (LT) |
-| | | | | | Enter | MacroNav (LT) |
+| | | | | | Enter | MacroNum (LT) |
 
 * F4 (DF): Double tap for Alt+F4 (close window)
 * F5 (DF): Double tap for Alt+F5 (hard refresh)
@@ -61,26 +61,23 @@ For design rationale and intent, see the Tour.
 |-----|---|---|---|---|---|---|
 | | | | Mouse Up |
 | | | Mouse Left | Mouse Down  | Mouse Right |
-| | Mouse Middle Click| | | | | 1Password |
-| | Numbers (LT) | Mouse Left Click | Mouse Right Click | | | Mute Mic |
-| Symbols (LT) | Scroll (LT) |
-
-* 1Password: macro for bringing up 1Password's Quick Access
-* Mute Mic: macro for (un)muting mic on Microsoft Teams calls
+| | | | | | | |
+| | Mouse Left Click| Mouse Right Click |  | | |  |
+| Mouse Middle Click | Scroll (LT) |
 
 ---
 
-## Layer 2 — Visual Studio
+## Layer 2 — VS
 ![Visual Studio](Layers%20Screenshots/2%20VS.png)
 
 ### Left
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |-----|---|---|---|---|---|---|
-| Tab | Close Tab | DeleteLine | Keep Tab | Feature Search |
-| Git Changes | Solution Explorer | Repos | Branches | Branch manager | Suggest Fixes |
-| | -occurrence | +occurrence | Git Pull | Git Push | Db Query (DF) |
+| Tab | Close Tab | Keep Tab | DeleteLine | Comment | Feature Search |
+|  | Solution Explorer | Repos | Branches | Branch manager | Fixes |
+| | Git Changes | New Branch | Git Pull | Git Push | Unused Line |
 | Base (LT) | Ctrl | Win | Alt |  | Mouse (LT) |
-| | | | | | Enter |
+| | | | | | |
 
 * DeleteLine: delete the entire line
 * Keep tab: persist a tab that is only open in preview mode
@@ -99,18 +96,18 @@ For design rationale and intent, see the Tour.
 ### Right
 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 |-----|---|---|---|---|---|---|
-| | | | Mouse Up | | | |
-| | | Mouse Left | Mouse Down  | Mouse Right | | |
-| | Mouse Middle Click| | | | | 1Password |
-| | Numbers (LT) | Mouse Left Click | Mouse Right Click ||| Mute Mic |
-| | Space |
+| | Rename | |  | | | |
+| | MembersList | ParamsInfo | Quick Info |  | | |
+| | +occurrence | -occurrence | AllOccurs | | |  |
+| |  |  |  |||  |
+| | DB Query |
 
 * 1Password: macro for bringing up 1Password's Quick Access
 * Mute Mic: macro for (un)muting mic on Microsoft Teams calls
 
 ---
 
-## Layer 3 — Left Numpad
+## Layer 3 — LPad
 ![Left Numpad](Layers%20Screenshots/3%20LPad.png)
 
 ### Left
@@ -119,23 +116,23 @@ For design rationale and intent, see the Tour.
 | | | 7 | 8 | 9 | |
 | U |  | 4 | 5 | 6 | |
 | | Win+X | 1 | 2 | 3 | |
-| Base (LT) |  | , | . | 0 | |
-| | | | | | Enter | MacroNav (LT) |
+| Base (LT) |  | . | , | 0 | |
+| | | | | | Enter | MacroNum (LT) |
 
 * Win+X: open Windows Quick Link Menu
 
 ---
 
-## Layer 4 — Macros & Navigation
-![Macros & Navigation](Layers%20Screenshots/4%20MacroNav.png)
+## Layer 4 — MacroNum
+![Macros & Navigation](Layers%20Screenshots/4%20MacroNum.png)
 
 ### Left
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |-----|---|---|---|---|---|---|
 | Esc (DF) | New (DF) | Save | Cut | Paste (DF) | New Tab |
-| Caps Lock | Delete | Backspace | Copy (DF) | Select All | Screenshot |
-| Alt+Ctrl+Tab | Ctrl+Del | Ctrl+Backspace | Undo | Redo | Focus URL |
-| | Ctrl | Win | Alt | Dev Tools | Lock |
+| Alt+Backspace | Delete | Backspace | Copy (DF) | Select All | Screenshot |
+| Alt+Del | Ctrl+Del | Ctrl+Backspace | Undo | Redo | Focus URL |
+| Alt+Ctrl+Tab | Ctrl | Win | Alt | Dev Tools | Lock |
 | | | | | | Enter |
 
 * Esc (DF): Task Manager
@@ -151,11 +148,11 @@ For design rationale and intent, see the Tour.
 ### Right
 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 |-----|---|---|---|---|---|---|
-| | Page Up | Home | Up | End | Brightness+ | Toggle Lighting |
-| | Page Down | Left | Down | Right | Brightness- | Toggle Animation |
-| | | Play | Previous | Next | | |
-| | | Mute | Volume- | Volume+ | | Set Color |
-| | Space |
+| | / | 7 | 8 | 9 | - |
+| | * | 4 | 5 | 6 | + | |
+| | | 1 | 2 | 3 |  | |
+| | Numpad (LT) | | . | , | | |
+| NavMedia (LT) | 0 |
 
 ---
 
@@ -184,7 +181,7 @@ For design rationale and intent, see the Tour.
 
 ---
 
-## Layer 6 — Mouse Scrolling
+## Layer 6 — Scroll
 ![Mouse Scrolling](Layers%20Screenshots/6%20Scroll.png)
 
 ### Right
@@ -198,28 +195,17 @@ For design rationale and intent, see the Tour.
 
 ---
 
-## Layer 7 — Numbers
-![Numbers](Layers%20Screenshots/7%20Numbers.png)
-
-### Left
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-|-----|---|---|---|---|---|---|
-| | 1 | 2 | 3 |  4 | 5 | |
-| | | | | | | |
-| | | | | | | |
-| Base (LT) | Ctrl | Win | Alt | | |
-| | | | | | Enter | MacroNav (LT) |
-
----
+## Layer 7 — NavMedia
+![NavMedia](Layers%20Screenshots/7%20NavMedia.png)
 
 ### Right
 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 |-----|---|---|---|---|---|---|
-| |6 | 7 | 8 | 9 | 0 |
-| | | 4 | 5 | 6 | Enter | |
-| | | 1 | 2 | 3 | Backspace | |
-| | | 0 | . | , | | Numpad (LT) |
-| Symbols (LT) | Space |
+| | Page Up | Home | Up | End | Brightness+ | Toggle Lighting |
+| | Page Down | Left | Down | Right | Brightness- | Toggle Animation |
+| | | Play | Previous | Next | | |
+| | | Mute | Volume- | Volume+ | | Set Color |
+| | Space |
 
 ---
 
@@ -229,23 +215,21 @@ For design rationale and intent, see the Tour.
 ### Left
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |-----|---|---|---|---|---|---|
-| | 1 | 2 | 3 |  4 | 5 | 
+| | | | |  | | 
 | | | | | | | |
 | | | | | | | |
 | Base (LT) | Ctrl | Win | Alt | |
-| | | | | | Enter | MacroNav (LT) |
-
-* On this layer, all the numbers are Numpad digits
+| | | | | | | |
 
 ---
 
 ### Right
 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 |-----|---|---|---|---|---|---|
-| |6 | 7 | 8 | 9 | 0 |
-| | | 4 | 5 | 6 | Enter | |
-| | | 1 | 2 | 3 | Backspace | |
-| | | 0 | . | , | | Numpad (LT) |
-| Symbols (LT) | Space |
+| | / | 7 | 8 | 9 | - |
+| | * | 4 | 5 | 6 | + | |
+| | | 1 | 2 | 3 | | |
+| | Enter | Backspace | . | , | | Base (LT) |
+| | 0 |
 
 * On this layer, all the numbers are Numpad digits
